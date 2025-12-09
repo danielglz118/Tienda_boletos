@@ -1,7 +1,7 @@
 <?php
 session_start();
 require('fpdf/fpdf.php');
-require_once(_DIR_ . '/../admin/includes/conexion.php');
+require_once('../admin/includes/conexion.php');
 
 // Verificar si el usuario está autenticado
 if (!isset($_SESSION['usuario'])) {

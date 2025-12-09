@@ -5,7 +5,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $asunto = htmlspecialchars($_POST['asunto']);
     $mensaje = htmlspecialchars($_POST['mensaje']);
 
-    $para = "admin@tudominio.com"; // 🛠️ Reemplaza con tu correo real
+    $para = "danielglz118@gmail.com"; // 🛠️ Reemplaza con tu correo real
     $titulo = "Nuevo mensaje de contacto: $asunto";
     $contenido = "Nombre: $nombre\n";
     $contenido .= "Correo: $email\n\n";

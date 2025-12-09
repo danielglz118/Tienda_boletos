@@ -9,8 +9,12 @@ if (!usuarioAutenticado() || !esAdmin()) {
 ?>
 
 <?php
-include('includes/conexion.php');
-include('includes/auth.php');
+include('conexion.php');
+include('auth.php');
+//include(__DIR__ . '/includes/conexion.php');
+//include(__DIR__ . '/includes/auth.php');
+//include('includes/conexion.php');
+//include('includes/auth.php');
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $nombre = $_POST['nombre'];

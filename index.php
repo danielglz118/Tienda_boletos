@@ -1,8 +1,7 @@
 <?php include('includes/header.php'); ?>
 
 <section>
-    <h2>Bienvenido a la Tienda de Boletos</h2>
-    <p>Compra tus boletos de cine fácil y rápido desde aquí.</p>
+       
 
     <!-- Carrusel (Slider con imágenes de películas) -->
     <div id="carrusel">
